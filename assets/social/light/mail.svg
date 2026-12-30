@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="75" height="32" viewBox="0 0 75 32" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="34" viewBox="0 0 90 34" role="img">
   <title>邮箱</title>
-  <rect x=".5" y=".5" width="74" height="31" rx="6.5" fill="#f1f6fb" stroke="#c8dcf0"/>
-  <g transform="translate(11 7) scale(.75)" fill="#186fc0" stroke-linecap="round" stroke-linejoin="round">
+  <rect x=".5" y=".5" width="89" height="33" rx="7" fill="#f1f6fb" stroke="#c8dcf0"/>
+  <g transform="translate(15 7) scale(.84)" fill="#186fc0" stroke-linecap="round" stroke-linejoin="round">
     <g fill="none" stroke="#186fc0" stroke-width="1.95"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 7 5.3q2 1.5 4 0L21 6"/></g>
   </g>
-  <text x="49.5" y="20.5" fill="#1f2328" textLength="29" lengthAdjust="spacingAndGlyphs" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="550" text-anchor="middle">邮箱</text>
+  <text x="57" y="22" fill="#1f2328" textLength="29" lengthAdjust="spacingAndGlyphs" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">邮箱</text>
 </svg>

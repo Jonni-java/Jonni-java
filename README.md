@@ -128,40 +128,35 @@
 ## 在这里找到我
 
 <p>
-  <a href="https://www.douyin.com/user/MS4wLjABAAAAZfQi3jZsovtljhoAnO0xdYKEGZjnlre6C0YkSzFB0jE"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/douyin.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/douyin.svg">
-    <img src="./assets/social/light/douyin.svg" alt="抖音">
-  </picture></a>
-  <a href="https://www.xiaohongshu.com/user/profile/6a6aad020000000013002c00"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/xiaohongshu.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/xiaohongshu.svg">
-    <img src="./assets/social/light/xiaohongshu.svg" alt="小红书">
-  </picture></a>
-  <a href="https://gitee.com/jonniyang"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/gitee.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/gitee.svg">
-    <img src="./assets/social/light/gitee.svg" alt="Gitee">
-  </picture></a>
-  <a href="https://gitcode.com/J_onni"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/gitcode.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/gitcode.svg">
-    <img src="./assets/social/light/gitcode.svg" alt="GitCode">
-  </picture></a>
-  <a href="https://x.com/JonniYang531"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/x.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/x.svg">
-    <img src="./assets/social/light/x.svg" alt="X">
-  </picture></a>
+  <a href="https://www.douyin.com/user/MS4wLjABAAAAZfQi3jZsovtljhoAnO0xdYKEGZjnlre6C0YkSzFB0jE"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/douyin.svg"><source
+    media="(prefers-color-scheme: light)" srcset="./assets/social/light/douyin.svg"><img
+    src="./assets/social/light/douyin.svg" alt="抖音"></picture></a>&thinsp;
+  <a href="https://www.xiaohongshu.com/user/profile/6a6aad020000000013002c00"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/xiaohongshu.svg"><source
+    media="(prefers-color-scheme: light)" srcset="./assets/social/light/xiaohongshu.svg"><img
+    src="./assets/social/light/xiaohongshu.svg" alt="小红书"></picture></a>&thinsp;
+  <a href="https://gitee.com/jonniyang"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/gitee.svg"><source
+    media="(prefers-color-scheme: light)" srcset="./assets/social/light/gitee.svg"><img
+    src="./assets/social/light/gitee.svg" alt="Gitee"></picture></a>&thinsp;
+  <a href="https://gitcode.com/J_onni"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/gitcode.svg"><source
+    media="(prefers-color-scheme: light)" srcset="./assets/social/light/gitcode.svg"><img
+    src="./assets/social/light/gitcode.svg" alt="GitCode"></picture></a>&thinsp;
+  <a href="https://x.com/JonniYang531"><picture><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/x.svg"><source
+    media="(prefers-color-scheme: light)" srcset="./assets/social/light/x.svg"><img
+    src="./assets/social/light/x.svg" alt="X"></picture></a>
 </p>
 
+<!-- GitHub 会把折叠箭头放在行首。左浮动让它跟在徽标右侧，零宽图片只负责对齐两行文字。 -->
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/mail.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/mail.svg">
-    <img src="./assets/social/light/mail.svg" alt="邮箱" align="middle">
-  </picture>&ensp;
-  <a href="mailto:jonniyang@icloud.com">jonniyang@icloud.com</a>
+    <img src="./assets/social/light/mail.svg" alt="邮箱" align="left">
+  </picture><a href="mailto:jonniyang@icloud.com">↗&nbsp;jonniyang@icloud.com</a><picture><img src="./assets/social/light/mail.svg" alt="" width="0" height="34" align="absmiddle"></picture>
 </p>
 
 <details>
@@ -169,11 +164,11 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/wechat.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/wechat.svg">
-      <img src="./assets/social/light/wechat.svg" alt="微信" align="middle">
-    </picture>&ensp;
-    点击查看二维码
+      <img src="./assets/social/light/wechat.svg" alt="微信" align="left">
+    </picture>点击查看二维码<picture><img src="./assets/social/light/wechat.svg" alt="" width="0" height="34" align="absmiddle"></picture>
   </summary>
   <p>
+    <br>
     <img src="./assets/social/wechat-qr.png" alt="Jonni 的个人微信二维码" width="180">
   </p>
 </details>
