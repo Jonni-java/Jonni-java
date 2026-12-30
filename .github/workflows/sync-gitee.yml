@@ -1,0 +1,107 @@
+name: 同步主页到 Gitee
+
+"on":
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# 连续推送时保留排队任务，不中断正在写入的 Git 进程。
+concurrency:
+  group: gitee-profile-main
+  queue: max
+
+jobs:
+  sync:
+    if: github.repository == 'Jonni-java/Jonni-java' && github.ref == 'refs/heads/main' && !github.event.deleted
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    environment:
+      name: gitee-profile
+      deployment: false
+    defaults:
+      run:
+        shell: bash
+    env:
+      GIT_CONFIG_NOSYSTEM: '1'
+      GIT_CONFIG_GLOBAL: /dev/null
+      GIT_TERMINAL_PROMPT: '0'
+      GIT_ALLOW_PROTOCOL: https
+      GITEE_URL: https://gitee.com/jonniyang/jonniyang.git
+
+    steps:
+      - name: 核对来源提交和目标分支
+        id: check
+        run: |
+          set -euo pipefail
+          # 只读公开历史，不检出或执行仓库中的文件。
+          git init --bare --quiet --template= "$RUNNER_TEMP/profile.git"
+          cd "$RUNNER_TEMP/profile.git"
+          git config http.followRedirects false
+          git fetch --quiet --no-tags --no-recurse-submodules \
+            https://github.com/Jonni-java/Jonni-java.git refs/heads/main
+          if [[ "$(git rev-parse FETCH_HEAD)" != "$GITHUB_SHA" ]]; then
+            echo "GitHub main 已更新，跳过过期任务。"
+            exit 0
+          fi
+
+          remote=$(git ls-remote --exit-code --refs "$GITEE_URL" refs/heads/main)
+          target=${remote%%$'\t'*}
+          if [[ "$target" == "$GITHUB_SHA" ]]; then
+            echo "Gitee main 已是 $GITHUB_SHA，无需推送。"
+            exit 0
+          fi
+          if ! git merge-base --is-ancestor "$target" "$GITHUB_SHA"; then
+            echo "::error::Gitee main 有未合入的提交，已停止同步。"
+            exit 1
+          fi
+          # 普通 push 也能重建刚被删除的分支。用服务端在推送时声明的旧值再核对一次。
+          git config sync.giteeBase "$target"
+          mkdir -p hooks
+          cat > hooks/pre-push <<'HOOK'
+          #!/bin/sh
+          set -eu
+          # 若本机一键同步已推送同一版本，Git 不传更新项，留给末步核验。
+          while read -r local_ref local_sha remote_ref remote_sha; do
+            test "$remote_ref" = refs/heads/main
+            test "$local_sha" = "$GITHUB_SHA"
+            test "$remote_sha" = "$(git config --get sync.giteeBase)"
+          done
+          HOOK
+          chmod 700 hooks/pre-push
+          echo "publish=true" >> "$GITHUB_OUTPUT"
+
+      - name: 仅快进推送主页 main
+        if: steps.check.outputs.publish == 'true'
+        env:
+          GITEE_PROFILE_TOKEN: ${{ secrets.GITEE_PROFILE_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/profile.git"
+          : "${GITEE_PROFILE_TOKEN:?请检查 gitee-profile 环境的仓库级令牌}"
+          # 只在 Git 请求指定仓库的凭据时从环境读取，不把令牌写入 URL、文件或参数。
+          helper='!provide() {
+            if [ "$1" = get ]; then
+              printf "username=jonniyang\npassword=%s\n" "$GITEE_PROFILE_TOKEN"
+            fi
+          }; provide'
+          git -c credential.helper= -c credential.useHttpPath=true \
+            -c "credential.$GITEE_URL.helper=$helper" \
+            push --no-follow-tags --recurse-submodules=no "$GITEE_URL" "$GITHUB_SHA:refs/heads/main"
+
+      - name: 验证 Gitee 提交号
+        if: steps.check.outputs.publish == 'true'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/profile.git"
+          for delay in 0 2 5; do
+            sleep "$delay"
+            if remote=$(git ls-remote --exit-code --refs "$GITEE_URL" refs/heads/main) &&
+              [[ "$remote" == "$GITHUB_SHA"$'\trefs/heads/main' ]]; then
+              echo "Gitee main 已同步到 $GITHUB_SHA。"
+              exit 0
+            fi
+          done
+          echo "::error::未能确认 Gitee main 与本次提交一致，请检查远端后重试。"
+          exit 1
