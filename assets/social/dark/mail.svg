@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="32" viewBox="0 0 75 32" role="img">
+  <title>邮箱</title>
+  <rect x=".5" y=".5" width="74" height="31" rx="6.5" fill="#172331" stroke="#24394f"/>
+  <g transform="translate(11 7) scale(.75)" fill="#6cb6ff" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#6cb6ff" stroke-width="1.95"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 7 5.3q2 1.5 4 0L21 6"/></g>
+  </g>
+  <text x="49.5" y="20.5" fill="#f0f6fc" textLength="29" lengthAdjust="spacingAndGlyphs" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="550" text-anchor="middle">邮箱</text>
+</svg>

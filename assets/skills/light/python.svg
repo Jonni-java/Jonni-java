@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="32" viewBox="0 0 92 32" role="img">
+  <title>Python</title>
+  <rect x=".5" y=".5" width="91" height="31" rx="6.5" fill="#f3f7fa" stroke="#cfdfeb"/>
+  <g transform="translate(11 7) scale(.75)" fill="#3879ad" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11.8 1C8 1 6.5 1.8 6.5 4.5v2h5.6v1.1H4.5C1.9 7.6.7 9.6.7 13c0 3.3 1.4 5 3.7 5h1.3v-2.2c0-2.5 1.6-4.3 4.4-4.3h4.3c2 0 3.4-1.1 3.4-3.1V4.6C17.8 2 16 1 11.8 1Z"/><path d="M11.8 1C8 1 6.5 1.8 6.5 4.5v2h5.6v1.1H4.5C1.9 7.6.7 9.6.7 13c0 3.3 1.4 5 3.7 5h1.3v-2.2c0-2.5 1.6-4.3 4.4-4.3h4.3c2 0 3.4-1.1 3.4-3.1V4.6C17.8 2 16 1 11.8 1Z" transform="rotate(180 12 12)" fill="#ffca37"/><circle cx="9.7" cy="4.1" r="1" fill="white"/><circle cx="14.3" cy="19.9" r="1" fill="white"/>
+  </g>
+  <text x="58" y="20.5" fill="#1f2328" textLength="46" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Liberation Sans,DejaVu Sans,sans-serif" font-size="13" font-weight="550" text-anchor="middle">Python</text>
+</svg>

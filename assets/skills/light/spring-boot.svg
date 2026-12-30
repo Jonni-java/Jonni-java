@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="32" viewBox="0 0 122 32" role="img">
+  <title>Spring Boot</title>
+  <rect x="0.5" y="0.5" width="121" height="31" rx="6.5" fill="#f6faf3" stroke="#d9ebcf" />
+  <svg viewBox="0 0 24 24" aria-hidden="true" x="11" y="7" width="18" height="18" fill="#62ab36" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.8 2h10.4a2 2 0 0 1 1.8 1l4.65 8a2 2 0 0 1 0 2L19 21a2 2 0 0 1-1.8 1H6.8A2 2 0 0 1 5 21L.35 13a2 2 0 0 1 0-2L5 3a2 2 0 0 1 1.8-1Z" />
+    <path d="M12 5.6v6M8.55 7.8a5.7 5.7 0 1 0 6.9 0" stroke="#ffffff" fill="none" stroke-width="2.35" />
+  </svg>
+  <text x="73" y="20.5" fill="#1f2328" textLength="76" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Liberation Sans,DejaVu Sans,sans-serif" font-size="13" font-weight="550" text-anchor="middle">Spring Boot</text>
+</svg>

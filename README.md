@@ -1,16 +1,163 @@
-## Hi there 👋
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/banners/sunrise-mobile-dark.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/banners/sunrise-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/sunrise-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/sunrise-light.png">
+  <img src="./assets/banners/sunrise-light.png" width="100%" alt="Hi, I’m Jonni. 写 Java，做 AI，也捣鼓些奇奇怪怪的小玩意。">
+</picture>
 
-<!--
-**Jonni-java/Jonni-java** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 关于我
 
-Here are some ideas to get you started:
+我是 Jonni，平时用 Java 写后端，也做 AI 应用。[日出来电 · SunCall](https://suncall.net/) 是我的独立工作室。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+少切一次窗口，少敲几下键盘，都是我愿意花时间写个插件的理由。
+
+<p>
+  <strong>常用技术</strong>&ensp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/java.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/java.svg">
+    <img src="./assets/skills/light/java.svg" alt="Java" align="middle">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/spring-boot.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/spring-boot.svg">
+    <img src="./assets/skills/light/spring-boot.svg" alt="Spring Boot" align="middle">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/spring-cloud.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/spring-cloud.svg">
+    <img src="./assets/skills/light/spring-cloud.svg" alt="Spring Cloud" align="middle">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/mysql.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/mysql.svg">
+    <img src="./assets/skills/light/mysql.svg" alt="MySQL" align="middle">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/oracle.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/oracle.svg">
+    <img src="./assets/skills/light/oracle.svg" alt="Oracle" align="middle">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/redis.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/redis.svg">
+    <img src="./assets/skills/light/redis.svg" alt="Redis" align="middle">
+  </picture>
+</p>
+
+<p>
+  <strong>正在学习</strong>&ensp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/go.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/go.svg">
+    <img src="./assets/skills/light/go.svg" alt="Go" align="middle">
+  </picture>
+</p>
+
+<p>
+  <strong>兴趣方向</strong>&ensp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/cpp.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/cpp.svg">
+    <img src="./assets/skills/light/cpp.svg" alt="C++" align="middle">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/python.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/python.svg">
+    <img src="./assets/skills/light/python.svg" alt="Python" align="middle">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/threejs.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/threejs.svg">
+    <img src="./assets/skills/light/threejs.svg" alt="Three.js" align="middle">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/ai.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/ai.svg">
+    <img src="./assets/skills/light/ai.svg" alt="AI" align="middle">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/git.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills/light/git.svg">
+    <img src="./assets/skills/light/git.svg" alt="开源社区" align="middle">
+  </picture>
+</p>
+
+我喜欢逛**开源社区**，尤其关注大家怎么用 **AI** 写测试、做代码审查。
+
+欢迎找我聊技术、分享开源项目，也欢迎告诉我你最想省掉的那一步。
+
+## 给 OpenIDEA 写的插件
+
+<p>
+  <a href="https://github.com/Jonni-java/OiGitToolBox"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/oigittoolbox-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/oigittoolbox-light.svg">
+    <img src="./assets/projects/oigittoolbox-light.svg" alt="OiGitToolBox · 在代码行尾查看最近一次提交和作者">
+  </picture></a>
+  <a href="https://github.com/Jonni-java/OiCamelCase"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/oicamelcase-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/oicamelcase-light.svg">
+    <img src="./assets/projects/oicamelcase-light.svg" alt="OiCamelCase · 用快捷键在 sun_call、sunCall 和 SUN_CALL 等命名风格间切换">
+  </picture></a>
+</p>
+
+## 我和 AI 的约定
+
+[**personal-dev-standards** ↗](https://github.com/Jonni-java/personal-dev-standards)
+
+先确认方案，再写代码。改完跑测试，中高风险的改动交给另一个 Agent 独立复核。
+
+## 在这里找到我
+
+<p>
+  <a href="https://www.douyin.com/user/MS4wLjABAAAAZfQi3jZsovtljhoAnO0xdYKEGZjnlre6C0YkSzFB0jE"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/douyin.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/douyin.svg">
+    <img src="./assets/social/light/douyin.svg" alt="抖音">
+  </picture></a>
+  <a href="https://www.xiaohongshu.com/user/profile/6a6aad020000000013002c00"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/xiaohongshu.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/xiaohongshu.svg">
+    <img src="./assets/social/light/xiaohongshu.svg" alt="小红书">
+  </picture></a>
+  <a href="https://gitee.com/jonniyang"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/gitee.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/gitee.svg">
+    <img src="./assets/social/light/gitee.svg" alt="Gitee">
+  </picture></a>
+  <a href="https://gitcode.com/J_onni"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/gitcode.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/gitcode.svg">
+    <img src="./assets/social/light/gitcode.svg" alt="GitCode">
+  </picture></a>
+  <a href="https://x.com/JonniYang531"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/x.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/x.svg">
+    <img src="./assets/social/light/x.svg" alt="X">
+  </picture></a>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/mail.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/mail.svg">
+    <img src="./assets/social/light/mail.svg" alt="邮箱" align="middle">
+  </picture>&ensp;
+  <a href="mailto:jonniyang@icloud.com">jonniyang@icloud.com</a>
+</p>
+
+<details>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/social/dark/wechat.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/social/light/wechat.svg">
+      <img src="./assets/social/light/wechat.svg" alt="微信" align="middle">
+    </picture>&ensp;
+    点击查看二维码
+  </summary>
+  <p>
+    <img src="./assets/social/wechat-qr.png" alt="Jonni 的个人微信二维码" width="180">
+  </p>
+</details>

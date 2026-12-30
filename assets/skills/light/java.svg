@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="32" viewBox="0 0 76 32" role="img">
+  <title>Java</title>
+  <rect x="0.5" y="0.5" width="75" height="31" rx="6.5" fill="#fef7f1" stroke="#f9dfc8" />
+  <svg viewBox="0 0 24 24" aria-hidden="true" x="11" y="7" width="18" height="18" fill="#e87819" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.6.2c4.8 5.1-10.7 5.8-3.6 12.2-2.7-4.9 9.5-7.2 3.6-12.2ZM18.9 4.9c-4.1.9-8.6 3.3-6.2 6.6.8 1.2.8 1.5-.4 2.7 5.8-2.2-2.6-4.1 6.6-9.3Z" />
+    <g fill="none" stroke="#16638b" stroke-width="1.3">
+      <path d="M7.4 12.1C-2 14.9 12 16.4 16.8 13.5M6.6 15.9c-3.8 1.8 4.9 3.3 9.2 1.2M7.3 18.7c-1.9 1.5 5.8 2.1 8.1 1M18 12.3c4.6-2.1 4.9 2.9-.1 4.3M5 20c-8 2.2 9 4.1 15.2.5" />
+    </g>
+  </svg>
+  <text x="50" y="20.5" fill="#1f2328" textLength="30" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Liberation Sans,DejaVu Sans,sans-serif" font-size="13" font-weight="550" text-anchor="middle">Java</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="32" viewBox="0 0 94 32" role="img">
+  <title>MySQL</title>
+  <rect x="0.5" y="0.5" width="93" height="31" rx="6.5" fill="#f1f7fa" stroke="#c6dfea" />
+  <svg viewBox="0 0 25 24" aria-hidden="true" x="11" y="7" width="18" height="18" fill="#117aa7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1.2 2.5c1.6-1.2 4.5.1 5.6 1.1 4.1-.2 7.6 2.8 9.5 6.6 1.4 2.9 3.1 5.4 6 6.6-2.3-.2-4.1.3-5.3.9 2.5 1 4.9 2.2 6.3 4.6-2.4-1.9-5.2-2.2-7.6-4.7M1.2 2.5c-.1 1.4 1.6 2.5 2.5 3.7 1.3 2.2.9 5.2 3 7.1 0-1.6.1-2.4.9-3.9 1.4 3.8 3.9 6.5 6.5 7.7M14 11.7l2.6 3.5" stroke="#117aa7" stroke-width="1.65" fill="none" />
+    <circle cx="6.8" cy="6.5" r=".95" />
+  </svg>
+  <text x="59" y="20.5" fill="#1f2328" textLength="48" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Liberation Sans,DejaVu Sans,sans-serif" font-size="13" font-weight="550" text-anchor="middle">MySQL</text>
+</svg>
