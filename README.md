@@ -121,14 +121,18 @@
 </p>
 
 <p>
-  <strong>点子进度</strong>
-  <kbd><a href="https://github.com/Jonni-java/Jonni-java/issues?q=is%3Aissue%20label%3Aidea%20is%3Aopen%20-label%3Ain-progress"><img
+  <strong>点子进度</strong><br><a
+    href="https://github.com/Jonni-java/Jonni-java/issues?q=is%3Aissue%20label%3Aidea%20is%3Aopen%20-label%3Ain-progress"><img
     src="https://img.shields.io/github/issues-search?query=repo%3AJonni-java%2FJonni-java%20is%3Aissue%20label%3Aidea%20is%3Aopen%20-label%3Ain-progress&amp;label=%E5%B7%B2%E6%94%B6%E5%88%B0&amp;labelColor=35465a&amp;color=3066ab&amp;style=flat"
-    alt="已收到" width="72" align="absmiddle"></a>⟶<a href="https://github.com/Jonni-java/Jonni-java/issues?q=is%3Aissue%20label%3Aidea%20is%3Aopen%20label%3Ain-progress"><img
+    alt="已收到" width="64" align="absmiddle"></a><picture><img
+    src="./assets/ideas/progress-arrow.svg" alt="" width="12" align="absmiddle"></picture><a
+    href="https://github.com/Jonni-java/Jonni-java/issues?q=is%3Aissue%20label%3Aidea%20is%3Aopen%20label%3Ain-progress"><img
     src="https://img.shields.io/github/issues-search?query=repo%3AJonni-java%2FJonni-java%20is%3Aissue%20label%3Aidea%20is%3Aopen%20label%3Ain-progress&amp;label=%E5%BC%80%E5%8F%91%E4%B8%AD&amp;labelColor=35465a&amp;color=a55214&amp;style=flat"
-    alt="开发中" width="72" align="absmiddle"></a>⟶<a href="https://github.com/Jonni-java/Jonni-java/issues?q=is%3Aissue%20label%3Aidea%20is%3Aclosed%20label%3Aimplemented"><img
+    alt="开发中" width="64" align="absmiddle"></a><picture><img
+    src="./assets/ideas/progress-arrow.svg" alt="" width="12" align="absmiddle"></picture><a
+    href="https://github.com/Jonni-java/Jonni-java/issues?q=is%3Aissue%20label%3Aidea%20is%3Aclosed%20label%3Aimplemented"><img
     src="https://img.shields.io/github/issues-search?query=repo%3AJonni-java%2FJonni-java%20is%3Aissue%20label%3Aidea%20is%3Aclosed%20label%3Aimplemented&amp;label=%E5%B7%B2%E5%AE%9E%E7%8E%B0&amp;labelColor=35465a&amp;color=167353&amp;style=flat"
-    alt="已实现" width="72" align="absmiddle"></a></kbd>
+    alt="已实现" width="64" align="absmiddle"></a>
 </p>
 
 <sub>点子会公开发布在 GitHub Issues，提交需要登录 GitHub。</sub>
