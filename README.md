@@ -103,6 +103,22 @@
   </picture></a>
 </p>
 
+## 开源点子箱
+
+**写代码时，哪一步你最想一键搞定？**<br>
+说不定，下一个小工具就从你的点子开始。
+
+<p>
+  <a href="https://github.com/Jonni-java/Jonni-java/issues/new?template=idea.yml"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ideas/idea-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ideas/idea-light.svg">
+    <img src="./assets/ideas/idea-light.svg" alt="投个点子 ↗" align="middle">
+  </picture></a>&ensp;
+  <a href="https://github.com/Jonni-java/Jonni-java/issues?q=is%3Aissue%20label%3Aidea" aria-label="看看大家的点子 ↗">看&NoBreak;看&NoBreak;大&NoBreak;家&NoBreak;的&NoBreak;点&NoBreak;子&nbsp;↗</a>
+</p>
+
+<sub>点子会公开发布在 GitHub Issues，提交需要登录 GitHub。</sub>
+
 ## 我和 AI 的约定
 
 [**personal-dev-standards** ↗](https://github.com/Jonni-java/personal-dev-standards)

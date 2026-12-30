@@ -1,0 +1,23 @@
+name: 投个点子
+description: 说说你写代码时最想一键搞定的那一步。
+title: "[点子] "
+labels:
+  - idea
+body:
+  - type: markdown
+    attributes:
+      value: 这是一条公开的 Issue，请勿填写个人联系方式、密钥或公司内部代码。
+  - type: textarea
+    id: repetitive-step
+    attributes:
+      label: 你想省掉哪一步？
+      placeholder: 查日志时，总要复制时间戳，切到网页去转换。
+    validations:
+      required: true
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: 希望怎么解决？（选填）
+      placeholder: 选中时间戳，按一下快捷键就能看到本地时间。
+    validations:
+      required: false
